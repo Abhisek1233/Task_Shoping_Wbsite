@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bundle Builder</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="bundle-builder">
+        <!-- Products Section -->
+        <div class="products-section">
+          <h2 class="title">Buy 3 and Save 30%</h2>
+          <div class="products-grid" id="productsGrid">
+            <!-- Products will be dynamically generated -->
+          </div>
+        </div>
+
+        <!-- Bundle Sidebar -->
+        <div class="bundle-sidebar">
+          <div class="bundle-header">
+            <h3 class="bundle-title">Create a Bundle</h3>
+            <p class="bundle-subtitle">
+              Add at&nbsp;<strong>least 3&nbsp;</strong> products and
+              <strong> &nbsp;Save 30%</strong>.
+            </p>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <!-- Selected Products / Skeleton -->
+          <div class="selected-products" id="selectedProducts">
+            <!-- Skeleton state by default -->
+            <div class="skeleton-container" id="skeletonContainer">
+              <div class="skeleton-item">
+                <div class="skeleton-image"></div>
+                <div class="skeleton-content">
+                  <div class="skeleton-line medium"></div>
+                  <div class="skeleton-line short"></div>
+                </div>
+              </div>
+              <div class="skeleton-item">
+                <div class="skeleton-image"></div>
+                <div class="skeleton-content">
+                  <div class="skeleton-line medium"></div>
+                  <div class="skeleton-line short"></div>
+                </div>
+              </div>
+              <div class="skeleton-item">
+                <div class="skeleton-image"></div>
+                <div class="skeleton-content">
+                  <div class="skeleton-line medium"></div>
+                  <div class="skeleton-line short"></div>
+                </div>
+              </div>
+            </div>
+            <div
+              class="actual-products"
+              id="actualProducts"
+              style="display: none"
+            >
+              <!-- Selected products will appear here -->
+            </div>
+          </div>
+
+          <!-- Pricing Section -->
+          <div class="pricing-section" id="pricingSection">
+            <div
+              class="pricing-row discount-row"
+              id="discountRow"
+              style="display: none"
+            >
+              <span>Discount</span>
+              <span id="discount">- $0.00</span>
+            </div>
+            <div class="pricing-row total-row">
+              <span>Subtotal</span>
+              <span id="total">$0.00</span>
+            </div>
+          </div>
+
+          <!-- CTA Button -->
+          <button class="add-bundle-btn" id="addBundleBtn">
+            <span>Add 3 Items to Proceed</span>
+            <span class="btn-arrow">›</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
